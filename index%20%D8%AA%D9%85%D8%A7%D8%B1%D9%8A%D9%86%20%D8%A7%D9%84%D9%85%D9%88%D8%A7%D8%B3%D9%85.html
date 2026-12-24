@@ -273,8 +273,8 @@ $('load').onchange=async e=>{
       if(r.p||r.from||r.to)(S.days[k]||(S.days[k]={}))[c]=r;
     S.extra=[...new Set([...S.extra,...(d.extra||[])])];
     save();entry();report();$('note').textContent='تم الاستيراد';
-  }catch(x){$('note').textContent='الملف غير صالح، اختر ملف التعبئة المرسل من الصفحة'}
-  e.target.value='';
+  }
+ 
 };
 </script>
 </body>
